@@ -1,0 +1,29 @@
+    1  git config --global user.name "Türker Beşe"
+    2  git config --global user.email "tpusat@gmail.com"
+    3  git config --global --list
+    4  git clone https://github.com/estornk/HW_10
+    5  touch text_ignore.txt
+    6  cd HW_10
+    7  nano .gitignore
+    8  git status
+    9  git add
+   10  git add .
+   11  git commit -m "text_ignore.txt dosyası .gitignore'a eklendi"
+   12  git log --oneline
+   13  touch main_test.txt
+   14  git add .
+   15  git commit -m "main_test.txt dosyası eklendi"
+   16  git status
+   17  git checkout -b develop
+   18  touch develop_test.txt
+   19  git add .
+   20  git commit -m "develop_test.txt dosyası eklendi"
+   21  echo "Bu develop dalı için bir test eklemesidir" >> develop_test.txt
+   22  git status
+   23  git add .
+   24  git commit -m "develop_test.txt dosyası güncellendi"
+   25  git log --oneline
+   26  git checkout main
+   27  git merge develop
+   28  git log --oneline --graph --decorate --all
+   29  history > command_list.csv
